@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Live</string>
+    <string name="accessibility_service_label">Live Sanctuary Guard</string>
+    <string name="accessibility_service_description">Keeps Reels, Shorts, browser loopholes, and bedtime spirals off your screen so you can live your life. Works 100% offline with zero internet permission.</string>
+    <string name="device_admin_label">Live Solo Vault Protection</string>
+    <string name="device_admin_description">Optional uninstall shield for your Solo Vault. Requests zero wipe or lock-device permissions.</string>
+</resources>

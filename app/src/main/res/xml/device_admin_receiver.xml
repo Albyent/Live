@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<device-admin xmlns:android="http://schemas.android.com/apk/res/android">
+    <!--
+        SAFETY INVARIANT:
+        Intentionally requests ZERO destructive policies (no wipe-data, no force-lock, no reset-password).
+        Serves purely as an uninstall confirmation shield when the user enables it in Solo Vault.
+    -->
+    <uses-policies />
+</device-admin>
